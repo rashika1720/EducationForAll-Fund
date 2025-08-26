@@ -55,6 +55,7 @@ Our mission is to leverage decentralized technology to create lasting educationa
 ## Contract Address Details
 
 Contract Id:ST379PACRT7VM6743ER6VFP0E6E9TN3VWV6A0GWY1.EducationForAllFundP
+![alt text](EDUCATION.PNG)
 
 ### Mainnet Deployment
 - **Contract Address**: [To be added after deployment]
